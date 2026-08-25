@@ -1,9 +1,9 @@
 const CONFIG = {
 
-    buyPrice: "$___",
+    buyPrice: "$63,275",
 
-    leasePrice: "$___",
+    leasePrice: "$3,889",
 
-    leaseText: "p.m. x ___",
+    leaseText: "p.m. x 18",
 
 };
